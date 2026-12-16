@@ -1,3 +1,5 @@
-bool is_aligned           # 정렬 완료 여부
-float32 ball_dist         # 공까지의 직선 거리 (m)
-float32 yaw_error         # 목표 방향과 남은 각도 오차 (rad)
+uint8 BALL_EDGE_TOP=1
+uint8 BALL_EDGE_BOTTOM=2
+uint8 BALL_EDGE_LEFT=4
+uint8 BALL_EDGE_RIGHT=8
+uint8 ball_edge_flags     # 공 바운딩 박스가 닿은 영상 가장자리 (bitmask)
