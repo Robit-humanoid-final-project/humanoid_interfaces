@@ -1,1 +1,1 @@
-uint8 vision_mode # 1: vision search, 2: vision align
+uint8 vision_mode # 1: vision search, 2: vision align, 3: close-ball search at kick tilt
