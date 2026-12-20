@@ -32,3 +32,13 @@ bool ball_detected      # 공 인식 여부
 float32 ball_x          # 공 전역 X 좌표 (m)
 float32 ball_y          # 공 전역 Y 좌표 (m)
 float32 ball_dist       # 발신 로봇과 공 사이의 거리 (m)
+
+# 로봇 1이 결정해 두 로봇이 공유하는 패스 계획
+bool coordination_valid   # 유효한 로봇 1 조정 정보 여부
+uint8 kicker_id           # 공을 차는 로봇 번호 (0: 미정)
+float32 kick_origin_x     # 킥 원점 X 좌표 (m)
+float32 kick_origin_y     # 킥 원점 Y 좌표 (m)
+bool receive_target_valid # 수신 목표 유효 여부
+float32 receive_target_x  # 수신 목표 X 좌표 (m)
+float32 receive_target_y  # 수신 목표 Y 좌표 (m)
+bool penalty_active       # 경기 시작 후 패널티 상태인지 여부
