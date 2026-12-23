@@ -42,3 +42,6 @@ bool receive_target_valid # 수신 목표 유효 여부
 float32 receive_target_x  # 수신 목표 X 좌표 (m)
 float32 receive_target_y  # 수신 목표 Y 좌표 (m)
 bool penalty_active       # 경기 시작 후 패널티 상태인지 여부
+bool pass_landing_valid
+float32 pass_landing_x
+float32 pass_landing_y
