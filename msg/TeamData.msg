@@ -45,3 +45,4 @@ bool penalty_active       # 경기 시작 후 패널티 상태인지 여부
 bool pass_landing_valid
 float32 pass_landing_x
 float32 pass_landing_y
+float32 pass_kick_elapsed -1.0 # 킥 명령 이후 경과 시간 (초), 미발행 시 -1
